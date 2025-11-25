@@ -1,0 +1,44 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:rgb(213, 148, 213); /* dark background */
+  padding: 1rem 2rem;
+  color: black;
+  font-family: Arial, sans-serif;
+  border: 1px solid black;
+  
+}
+
+/* Logo styling */
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Navigation links container */
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+ 
+}
+
+/* Each link item */
+.nav-links li {
+  margin-left: 1.5rem;
+}
+
+/* Link anchor tag */
+.nav-links a {
+  color: black;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: grey; /* gold color on hover */
+}
