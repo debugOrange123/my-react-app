@@ -2,8 +2,11 @@ import React from "react";
 import './Navbar.css';
 
 
-const Navbar = () => {
+const Navbar = ({user}) => {
   return (
+   
+    <>
+    <h1>welcome, {user}</h1>
     <nav className="navbar">
       <div className="nav-logo">My Portfolio App</div>
       <ul className="nav-links">
@@ -14,7 +17,11 @@ const Navbar = () => {
         <li><a href="/resume">Resume</a></li>
 
       </ul>
+
+    
     </nav>
+    
+    </>
   );
 };
 

@@ -2,13 +2,13 @@ import React from 'react'
 import work from '../../assets/work.png'
 
 const About = () => {
-  return (
-    <div>
-
+    return (
         <div>
+
+            <div>
                 <div>
-        <pre>
-            {`
+                    <pre>
+                        {`
             Hi everyone! I'm Gurpreet kaur from Amritsar, India.
 
             I'have recently completed my training as a React.js Front End Developer
@@ -22,33 +22,33 @@ const About = () => {
             Watching Experienced Developer's Tech podcasts ✍️
             Traveling and Exploring New Places 🌍
             `}
-              
 
-        </pre>
 
-        <pre>
-            {
-                `
+                    </pre>
+
+                    <pre>
+                        {
+                            `
                 "Strive to build things that make a
                       difference!"
                       --Gurpreet 
                 `
-            }
+                        }
 
-        </pre>
+                    </pre>
 
-        
 
-        </div>
-        <div>
-         
-            <img src={work} alt='Work' />
-         
-       </div>
 
-        </div>
+                </div>
+                <div>
 
-        
+                    <img src={work} alt='Work' />
+
+                </div>
+
+            </div>
+
+
             <h1>Professional Skillset</h1>
             <button>HTML</button>
             <button>CSS</button>
@@ -61,8 +61,8 @@ const About = () => {
 
 
 
-    </div>
-  )
+        </div>
+    )
 }
 
 export default About;

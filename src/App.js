@@ -9,9 +9,13 @@ import Resume from './pages/Resume/Resume';
 
 
 const App = () => {
+
+  const user = "Gurpreet";
+
+  
   return (
     <div>
-      <Navbar/>
+      <Navbar user = {user} />
       <Routes>
       <Route path="/" element={<Home/>} />
       <Route path="/about" element={<About/>} />
